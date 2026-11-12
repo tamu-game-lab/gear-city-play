@@ -1,0 +1,428 @@
+{
+  "models": {
+    "road.straight": {
+      "file": "road-straight.glb",
+      "pack": "City Kit Roads",
+      "bytes": 16712,
+      "scale": 1,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ]
+      },
+      "triangles": 44
+    },
+    "road.corner": {
+      "file": "road-bend.glb",
+      "pack": "City Kit Roads",
+      "bytes": 31632,
+      "scale": 1,
+      "yaw": 90,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ]
+      },
+      "triangles": 260
+    },
+    "road.tee": {
+      "file": "road-tee.glb",
+      "pack": "City Kit Roads",
+      "bytes": 19364,
+      "scale": 1,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ]
+      },
+      "triangles": 84
+    },
+    "bridge.fixed": {
+      "file": "road-bridge.glb",
+      "pack": "City Kit Roads",
+      "bytes": 36272,
+      "scale": 1,
+      "yaw": 90,
+      "offset": [
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.52,
+          0.5
+        ]
+      },
+      "triangles": 240
+    },
+    "bridge.deck": {
+      "file": "road-straight.glb",
+      "pack": "City Kit Roads",
+      "bytes": 16712,
+      "scale": 1,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ]
+      },
+      "triangles": 44
+    },
+    "light.traffic": {
+      "file": "traffic-light.glb",
+      "pack": "City Kit Roads",
+      "bytes": 31812,
+      "scale": 0.62136,
+      "yaw": 0,
+      "offset": [
+        0.0086,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.0726,
+          0.0,
+          -0.045
+        ],
+        "max": [
+          0.045,
+          0.515,
+          0.045
+        ]
+      },
+      "triangles": 212
+    },
+    "prop.post": {
+      "file": "post.glb",
+      "pack": "City Kit Roads",
+      "bytes": 26788,
+      "scale": 1.15508,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.0375,
+          0,
+          -0.0375
+        ],
+        "max": [
+          0.0375,
+          0.23375,
+          0.0375
+        ]
+      },
+      "triangles": 144
+    },
+    "building.hub": {
+      "file": "building-hub.glb",
+      "pack": "City Kit Industrial",
+      "bytes": 88584,
+      "scale": 0.79931,
+      "yaw": 270,
+      "offset": [
+        0.3531,
+        0.0,
+        -0.4956
+      ],
+      "bounds": {
+        "min": [
+          -0.88359,
+          0,
+          -0.0
+        ],
+        "max": [
+          0.0,
+          0.918,
+          1.24
+        ]
+      },
+      "triangles": 868
+    },
+    "building.clinic": {
+      "file": "building-clinic.glb",
+      "pack": "City Kit Commercial",
+      "bytes": 258036,
+      "scale": 0.49453,
+      "yaw": 270,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -1.04179,
+          0,
+          -0.471
+        ],
+        "max": [
+          1.04179,
+          1.47,
+          0.471
+        ]
+      },
+      "triangles": 2960
+    },
+    "building.filler.1": {
+      "file": "building-filler-1.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 81588,
+      "scale": 0.77779,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.64319,
+          0,
+          -0.514
+        ],
+        "max": [
+          0.64319,
+          0.7375,
+          0.514
+        ]
+      },
+      "triangles": 800
+    },
+    "building.filler.2": {
+      "file": "building-filler-2.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 121068,
+      "scale": 0.77914,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.51679,
+          0,
+          -0.51
+        ],
+        "max": [
+          0.51679,
+          1.04919,
+          0.51
+        ]
+      },
+      "triangles": 1310
+    },
+    "building.filler.3": {
+      "file": "building-filler-3.glb",
+      "pack": "City Kit Industrial",
+      "bytes": 75680,
+      "scale": 0.75997,
+      "yaw": 0,
+      "offset": [
+        0.4415,
+        0.0,
+        -0.212
+      ],
+      "bounds": {
+        "min": [
+          -1.24179,
+          -0.0,
+          -0.376
+        ],
+        "max": [
+          0.07993,
+          0.73354,
+          0.934
+        ]
+      },
+      "triangles": 698
+    },
+    "character.p1": {
+      "file": "character-p1.glb",
+      "pack": "Blocky Characters",
+      "bytes": 124720,
+      "scale": 0.07407,
+      "yaw": 90,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.8,
+          0,
+          -0.4
+        ],
+        "max": [
+          0.8,
+          2.7,
+          0.4
+        ]
+      },
+      "triangles": 72,
+      "clips": {
+        "idle": "idle",
+        "walk": "walk",
+        "jump": "sprint",
+        "carry": "holding-both"
+      }
+    },
+    "character.p2": {
+      "file": "character-p2.glb",
+      "pack": "Blocky Characters",
+      "bytes": 129552,
+      "scale": 0.07407,
+      "yaw": 90,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.8,
+          0,
+          -0.4
+        ],
+        "max": [
+          0.8,
+          2.7,
+          0.4
+        ]
+      },
+      "triangles": 72,
+      "clips": {
+        "idle": "idle",
+        "walk": "walk",
+        "jump": "sprint",
+        "carry": "holding-both"
+      }
+    },
+    "character.p3": {
+      "file": "character-p3.glb",
+      "pack": "Blocky Characters",
+      "bytes": 126080,
+      "scale": 0.07407,
+      "yaw": 90,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.8,
+          0,
+          -0.4
+        ],
+        "max": [
+          0.8,
+          2.7,
+          0.4
+        ]
+      },
+      "triangles": 72,
+      "clips": {
+        "idle": "idle",
+        "walk": "walk",
+        "jump": "sprint",
+        "carry": "holding-both"
+      }
+    },
+    "character.p4": {
+      "file": "character-p4.glb",
+      "pack": "Blocky Characters",
+      "bytes": 124384,
+      "scale": 0.07407,
+      "yaw": 90,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.8,
+          0,
+          -0.4
+        ],
+        "max": [
+          0.8,
+          2.7,
+          0.4
+        ]
+      },
+      "triangles": 72,
+      "clips": {
+        "idle": "idle",
+        "walk": "walk",
+        "jump": "sprint",
+        "carry": "holding-both"
+      }
+    }
+  }
+}

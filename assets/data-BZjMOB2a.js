@@ -1,0 +1,1 @@
+function e(t){return Array.isArray(t)?t.map(t=>e(t)):typeof t==`object`&&t?Object.fromEntries(Object.entries(t).map(([t,n])=>[t,e(n)])):t}function t(e){if(typeof e==`object`&&e){for(let n of Object.values(e))t(n);Object.freeze(e)}return e}export{t as n,e as t};
