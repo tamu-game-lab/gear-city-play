@@ -1,12 +1,13 @@
 # Kenney assets for the crew dash
 
-All models come from Kenney packs (kenney.nl), license CC0. Each pack's License.txt carries the line: "License: (Creative Commons Zero, CC0) http://creativecommons.org/publicdomain/zero/1.0/".
+All models come from Kenney packs (kenney.nl), license CC0. Each pack's License.txt (at the top of the zip, and in the Car Kit as kenney_car-kit/License.txt, "Car Kit (3.1)") carries the line: "License: (Creative Commons Zero, CC0) http://creativecommons.org/publicdomain/zero/1.0/".
 
 ## Packs
 
 | Pack | Version | Page (not checked online) |
 |---|---|---|
 | Blocky Characters | 2.0 | https://kenney.nl/assets/blocky-characters |
+| Car Kit | 3.1 | https://kenney.nl/assets/car-kit |
 | City Kit Roads | 2.2 | https://kenney.nl/assets/city-kit-roads |
 | City Kit Commercial | 2.1 | https://kenney.nl/assets/city-kit-commercial |
 | City Kit Industrial | 2.0 | https://kenney.nl/assets/city-kit-industrial |
@@ -33,15 +34,19 @@ Each file is the source GLB with its texture embedded (made with app/scripts/ken
 | character-p2.glb | character.p2 | kenney_blocky-characters_20/Models/GLB format/character-p.glb | 129552 |
 | character-p3.glb | character.p3 | kenney_blocky-characters_20/Models/GLB format/character-e.glb | 126080 |
 | character-p4.glb | character.p4 | kenney_blocky-characters_20/Models/GLB format/character-c.glb | 124384 |
+| vehicle-van.glb | vehicle.van | kenney_car-kit/Models/GLB format/delivery.glb | 252516 |
+| vehicle-car-1.glb | vehicle.car.1 | kenney_car-kit/Models/GLB format/sedan.glb | 184520 |
+| vehicle-car-2.glb | vehicle.car.2 | kenney_car-kit/Models/GLB format/hatchback-sports.glb | 210108 |
+| vehicle-car-3.glb | vehicle.car.3 | kenney_car-kit/Models/GLB format/suv.glb | 219852 |
 
-Total: 1292272 bytes in 15 files.
+Total: 2159268 bytes in 19 files.
 
 ## Ids left as stand-ins (no manifest entry)
 
 - road.end: the level has no such tile.
 - road.driveway: the tile is 0.1 x 0.6 block; no pack piece fits.
 - prop.sign: no blank board model; the game draws its own wording face.
-- vehicle.van, vehicle.car.1 to .3, prop.drone: no vehicles or aircraft in these packs.
+- prop.drone: no aircraft in these packs (the vehicles now come from the Car Kit).
 - prop.lever, prop.console: nothing suitable in these packs.
 - prop.box, prop.crate, prop.can: no cube-shaped crate, box or can in these packs.
 
