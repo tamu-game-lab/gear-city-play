@@ -37,8 +37,19 @@ Each file is the source GLB with its texture embedded (made with app/scripts/ken
 | vehicle-car-1.glb | vehicle.car.1 | kenney_car-kit/Models/GLB format/sedan.glb | 184520 |
 | vehicle-car-2.glb | vehicle.car.2 | kenney_car-kit/Models/GLB format/hatchback-sports.glb | 210108 |
 | vehicle-car-3.glb | vehicle.car.3 | kenney_car-kit/Models/GLB format/suv.glb | 219852 |
+| vehicle-ambulance.glb | vehicle.ambulance | kenney_car-kit/Models/GLB format/ambulance.glb | 245816 |
+| prop-crate.glb | prop.crate | kenney_car-kit/Models/GLB format/box.glb | 26528 |
+| prop-tank.glb | prop.tank | kenney_city-kit-industrial_2.0/Models/GLB format/detail-tank.glb | 43472 |
+| prop-fuel-station.glb | prop.fuelStation | kenney_city-kit-industrial_2.0/Models/GLB format/detail-tank-large.glb | 59480 |
+| prop-container-a.glb | prop.container.a | kenney_city-kit-industrial_2.0/Models/GLB format/shipping-container-a.glb | 48664 |
+| prop-container-b.glb | prop.container.b | kenney_city-kit-industrial_2.0/Models/GLB format/shipping-container-b.glb | 49088 |
+| prop-water-tower.glb | prop.waterTower | kenney_city-kit-industrial_2.0/Models/GLB format/water-tower.glb | 105864 |
+| prop-tree-large.glb | prop.tree.large | kenney_city-kit-suburban_20/Models/GLB format/tree-large.glb | 17640 |
+| prop-tree-small.glb | prop.tree.small | kenney_city-kit-suburban_20/Models/GLB format/tree-small.glb | 17640 |
+| prop-planter.glb | prop.planter | kenney_city-kit-suburban_20/Models/GLB format/planter.glb | 32196 |
+| prop-lamp.glb | prop.lamp | kenney_city-kit-roads/Models/GLB format/light-curved.glb | 20956 |
 
-Total GLBs: 1790532 bytes in 18 files.
+Total GLBs: 2457876 bytes in 29 files.
 
 ## Character skins
 
@@ -65,7 +76,7 @@ All 18 Blocky Character skins share the single rig/mesh in `character-p1.glb` an
 | skins/q.png | q | kenney_blocky-characters_20/Models/GLB format/Textures/texture-q.png | 16102 |
 | skins/r.png | r | kenney_blocky-characters_20/Models/GLB format/Textures/texture-r.png | 13909 |
 
-Total skins: 301951 bytes in 18 files. Combined total: 2092483 bytes in 36 files.
+Total skins: 301951 bytes in 18 files. Combined total: 2759827 bytes in 47 files.
 
 ## Ids left as stand-ins (no manifest entry)
 
@@ -74,7 +85,7 @@ Total skins: 301951 bytes in 18 files. Combined total: 2092483 bytes in 36 files
 - prop.sign: no blank board model; the game draws its own wording face.
 - prop.drone: no aircraft in these packs (the vehicles now come from the Car Kit).
 - prop.lever, prop.console: nothing suitable in these packs.
-- prop.box, prop.crate, prop.can: no cube-shaped crate, box or can in these packs.
+- prop.box, prop.can: no stand-in replacement mapped for warehouse storage boxes or fuel cans in these packs.
 
 ## Source archives
 

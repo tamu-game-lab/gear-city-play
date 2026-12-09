@@ -573,6 +573,281 @@
         ]
       },
       "triangles": 2474
+    },
+    "vehicle.ambulance": {
+      "file": "vehicle-ambulance.glb",
+      "pack": "Car Kit",
+      "bytes": 245816,
+      "scale": 0.16,
+      "yaw": 90,
+      "offset": [
+        0.0,
+        0.0,
+        0.004
+      ],
+      "bounds": {
+        "min": [
+          -0.75,
+          0,
+          -1.65
+        ],
+        "max": [
+          0.75,
+          1.8,
+          1.6
+        ]
+      },
+      "triangles": 2804
+    },
+    "prop.crate": {
+      "file": "prop-crate.glb",
+      "pack": "Car Kit",
+      "bytes": 26528,
+      "scale": 0.1049,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.3575,
+          0,
+          -0.3575
+        ],
+        "max": [
+          0.3575,
+          0.715,
+          0.3575
+        ]
+      },
+      "triangles": 124
+    },
+    "prop.tank": {
+      "file": "prop-tank.glb",
+      "pack": "City Kit Industrial",
+      "bytes": 43472,
+      "scale": 0.52974,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.424,
+          0,
+          -0.25765
+        ],
+        "max": [
+          0.424,
+          0.4153,
+          0.25765
+        ]
+      },
+      "triangles": 310
+    },
+    "prop.fuelStation": {
+      "file": "prop-fuel-station.glb",
+      "pack": "City Kit Industrial",
+      "bytes": 59480,
+      "scale": 0.37437,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.02621
+      ],
+      "bounds": {
+        "min": [
+          -0.75421,
+          0,
+          -0.89421
+        ],
+        "max": [
+          0.75421,
+          0.96161,
+          0.75421
+        ]
+      },
+      "triangles": 566
+    },
+    "prop.container.a": {
+      "file": "prop-container-a.glb",
+      "pack": "City Kit Industrial",
+      "bytes": 48664,
+      "scale": 1.0917,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.1863,
+          0,
+          -0.4113
+        ],
+        "max": [
+          0.1863,
+          0.34808,
+          0.4113
+        ]
+      },
+      "triangles": 402
+    },
+    "prop.container.b": {
+      "file": "prop-container-b.glb",
+      "pack": "City Kit Industrial",
+      "bytes": 49088,
+      "scale": 1.0917,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.1863,
+          0,
+          -0.4113
+        ],
+        "max": [
+          0.1863,
+          0.34808,
+          0.4113
+        ]
+      },
+      "triangles": 402
+    },
+    "prop.waterTower": {
+      "file": "prop-water-tower.glb",
+      "pack": "City Kit Industrial",
+      "bytes": 105864,
+      "scale": 0.44358,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.42611,
+          0,
+          -0.4159
+        ],
+        "max": [
+          0.42611,
+          2.14167,
+          0.4159
+        ]
+      },
+      "triangles": 968
+    },
+    "prop.tree.large": {
+      "file": "prop-tree-large.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 17640,
+      "scale": 0.67797,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.10522,
+          0,
+          -0.1215
+        ],
+        "max": [
+          0.10522,
+          0.767,
+          0.1215
+        ]
+      },
+      "triangles": 42
+    },
+    "prop.tree.small": {
+      "file": "prop-tree-small.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 17640,
+      "scale": 0.59965,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.10522,
+          0,
+          -0.1215
+        ],
+        "max": [
+          0.10522,
+          0.567,
+          0.1215
+        ]
+      },
+      "triangles": 42
+    },
+    "prop.planter": {
+      "file": "prop-planter.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 32196,
+      "scale": 0.67755,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.00039
+      ],
+      "bounds": {
+        "min": [
+          -0.2,
+          0,
+          -0.15057
+        ],
+        "max": [
+          0.2,
+          0.17711,
+          0.14943
+        ]
+      },
+      "triangles": 204
+    },
+    "prop.lamp": {
+      "file": "prop-lamp.glb",
+      "pack": "City Kit Roads",
+      "bytes": 20956,
+      "scale": 0.71111,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.025,
+          0,
+          -0.2
+        ],
+        "max": [
+          0.025,
+          0.675,
+          0.025
+        ]
+      },
+      "triangles": 92
     }
   },
   "skins": {
