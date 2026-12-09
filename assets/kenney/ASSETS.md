@@ -25,21 +25,47 @@ Each file is the source GLB with its texture embedded (made with app/scripts/ken
 | road-bridge.glb | bridge.fixed | kenney_city-kit-roads/Models/GLB format/road-bridge.glb | 36272 |
 | traffic-light.glb | light.traffic | kenney_city-kit-roads/Models/GLB format/traffic-light.glb | 31812 |
 | post.glb | prop.post | kenney_city-kit-roads/Models/GLB format/construction-light.glb | 26788 |
+| prop-barrier.glb | prop.barrier | kenney_city-kit-roads/Models/GLB format/construction-barrier.glb | 18524 |
+| prop-cone.glb | prop.cone | kenney_city-kit-roads/Models/GLB format/construction-cone.glb | 18528 |
 | building-hub.glb | building.hub | kenney_city-kit-industrial_2.0/Models/GLB format/building-o.glb | 88584 |
 | building-clinic.glb | building.clinic | kenney_city-kit-commercial_2.1/Models/GLB format/building-k.glb | 258036 |
 | building-filler-1.glb | building.filler.1 | kenney_city-kit-suburban_20/Models/GLB format/building-type-i.glb | 81588 |
 | building-filler-2.glb | building.filler.2 | kenney_city-kit-suburban_20/Models/GLB format/building-type-l.glb | 121068 |
 | building-filler-3.glb | building.filler.3 | kenney_city-kit-industrial_2.0/Models/GLB format/building-h.glb | 75680 |
-| character-p1.glb | character.p1 | kenney_blocky-characters_20/Models/GLB format/character-d.glb | 124720 |
-| character-p2.glb | character.p2 | kenney_blocky-characters_20/Models/GLB format/character-p.glb | 129552 |
-| character-p3.glb | character.p3 | kenney_blocky-characters_20/Models/GLB format/character-e.glb | 126080 |
-| character-p4.glb | character.p4 | kenney_blocky-characters_20/Models/GLB format/character-c.glb | 124384 |
-| vehicle-van.glb | vehicle.van | kenney_car-kit/Models/GLB format/delivery.glb | 252516 |
+| character-p1.glb | character.p1, character.p2, character.p3, character.p4 | kenney_blocky-characters_20/Models/GLB format/character-d.glb | 124720 |
+| vehicle-van.glb | vehicle.van | kenney_car-kit/Models/GLB format/delivery-flat.glb | 226744 |
 | vehicle-car-1.glb | vehicle.car.1 | kenney_car-kit/Models/GLB format/sedan.glb | 184520 |
 | vehicle-car-2.glb | vehicle.car.2 | kenney_car-kit/Models/GLB format/hatchback-sports.glb | 210108 |
 | vehicle-car-3.glb | vehicle.car.3 | kenney_car-kit/Models/GLB format/suv.glb | 219852 |
 
-Total: 2159268 bytes in 19 files.
+Total GLBs: 1790532 bytes in 18 files.
+
+## Character skins
+
+All 18 Blocky Character skins share the single rig/mesh in `character-p1.glb` and swap its base colour texture at runtime via `manifest.json` `"skins"`.
+
+| File | Skin id | Source path inside the pack | Bytes |
+|---|---|---|---|
+| skins/a.png | a | kenney_blocky-characters_20/Models/GLB format/Textures/texture-a.png | 20171 |
+| skins/b.png | b | kenney_blocky-characters_20/Models/GLB format/Textures/texture-b.png | 15606 |
+| skins/c.png | c | kenney_blocky-characters_20/Models/GLB format/Textures/texture-c.png | 12829 |
+| skins/d.png | d | kenney_blocky-characters_20/Models/GLB format/Textures/texture-d.png | 13151 |
+| skins/e.png | e | kenney_blocky-characters_20/Models/GLB format/Textures/texture-e.png | 14509 |
+| skins/f.png | f | kenney_blocky-characters_20/Models/GLB format/Textures/texture-f.png | 15886 |
+| skins/g.png | g | kenney_blocky-characters_20/Models/GLB format/Textures/texture-g.png | 16069 |
+| skins/h.png | h | kenney_blocky-characters_20/Models/GLB format/Textures/texture-h.png | 16215 |
+| skins/i.png | i | kenney_blocky-characters_20/Models/GLB format/Textures/texture-i.png | 14496 |
+| skins/j.png | j | kenney_blocky-characters_20/Models/GLB format/Textures/texture-j.png | 17576 |
+| skins/k.png | k | kenney_blocky-characters_20/Models/GLB format/Textures/texture-k.png | 17437 |
+| skins/l.png | l | kenney_blocky-characters_20/Models/GLB format/Textures/texture-l.png | 22764 |
+| skins/m.png | m | kenney_blocky-characters_20/Models/GLB format/Textures/texture-m.png | 19343 |
+| skins/n.png | n | kenney_blocky-characters_20/Models/GLB format/Textures/texture-n.png | 16824 |
+| skins/o.png | o | kenney_blocky-characters_20/Models/GLB format/Textures/texture-o.png | 21064 |
+| skins/p.png | p | kenney_blocky-characters_20/Models/GLB format/Textures/texture-p.png | 18000 |
+| skins/q.png | q | kenney_blocky-characters_20/Models/GLB format/Textures/texture-q.png | 16102 |
+| skins/r.png | r | kenney_blocky-characters_20/Models/GLB format/Textures/texture-r.png | 13909 |
+
+Total skins: 301951 bytes in 18 files. Combined total: 2092483 bytes in 36 files.
 
 ## Ids left as stand-ins (no manifest entry)
 
