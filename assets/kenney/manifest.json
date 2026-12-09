@@ -848,6 +848,106 @@
         ]
       },
       "triangles": 92
+    },
+    "prop.house.a": {
+      "file": "prop-house-a.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 110424,
+      "scale": 0.83979,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.65,
+          0,
+          -0.51407
+        ],
+        "max": [
+          0.65,
+          0.83354,
+          0.51407
+        ]
+      },
+      "triangles": 1174
+    },
+    "prop.house.b": {
+      "file": "prop-house-b.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 159200,
+      "scale": 0.6303,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.87819,
+          0,
+          -0.514
+        ],
+        "max": [
+          0.87819,
+          1.2375,
+          0.514
+        ]
+      },
+      "triangles": 1757
+    },
+    "prop.house.c": {
+      "file": "prop-house-c.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 105416,
+      "scale": 0.91121,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.725,
+          0,
+          -0.589
+        ],
+        "max": [
+          0.725,
+          0.76821,
+          0.589
+        ]
+      },
+      "triangles": 1067
+    },
+    "prop.house.d": {
+      "file": "prop-house-d.glb",
+      "pack": "City Kit Suburban",
+      "bytes": 121068,
+      "scale": 0.71484,
+      "yaw": 0,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds": {
+        "min": [
+          -0.51679,
+          0,
+          -0.51
+        ],
+        "max": [
+          0.51679,
+          1.04919,
+          0.51
+        ]
+      },
+      "triangles": 1310
     }
   },
   "skins": {

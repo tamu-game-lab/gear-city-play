@@ -48,8 +48,12 @@ Each file is the source GLB with its texture embedded (made with app/scripts/ken
 | prop-tree-small.glb | prop.tree.small | kenney_city-kit-suburban_20/Models/GLB format/tree-small.glb | 17640 |
 | prop-planter.glb | prop.planter | kenney_city-kit-suburban_20/Models/GLB format/planter.glb | 32196 |
 | prop-lamp.glb | prop.lamp | kenney_city-kit-roads/Models/GLB format/light-curved.glb | 20956 |
+| prop-house-a.glb | prop.house.a | kenney_city-kit-suburban_20/Models/GLB format/building-type-a.glb | 110424 |
+| prop-house-b.glb | prop.house.b | kenney_city-kit-suburban_20/Models/GLB format/building-type-d.glb | 159200 |
+| prop-house-c.glb | prop.house.c | kenney_city-kit-suburban_20/Models/GLB format/building-type-g.glb | 105416 |
+| prop-house-d.glb | prop.house.d | kenney_city-kit-suburban_20/Models/GLB format/building-type-l.glb | 121068 |
 
-Total GLBs: 2457876 bytes in 29 files.
+Total GLBs: 2953984 bytes in 33 files.
 
 ## Character skins
 
@@ -76,7 +80,7 @@ All 18 Blocky Character skins share the single rig/mesh in `character-p1.glb` an
 | skins/q.png | q | kenney_blocky-characters_20/Models/GLB format/Textures/texture-q.png | 16102 |
 | skins/r.png | r | kenney_blocky-characters_20/Models/GLB format/Textures/texture-r.png | 13909 |
 
-Total skins: 301951 bytes in 18 files. Combined total: 2759827 bytes in 47 files.
+Total skins: 301951 bytes in 18 files. Combined total: 3255935 bytes in 51 files.
 
 ## Ids left as stand-ins (no manifest entry)
 
